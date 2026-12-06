@@ -16,6 +16,8 @@
     playerctl
     hyprlock
     hypridle
+    libimobiledevice
+    ifuse
   ];
 
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
@@ -74,4 +76,6 @@
   services.displayManager.gdm.enable = true;
 
   services.printing.enable = true;
+
+  services.usbmuxd.enable = true;
 }

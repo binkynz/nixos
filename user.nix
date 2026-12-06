@@ -15,6 +15,7 @@
     cqlsh-rs
     just
     lazygit
+    gh
     atuin
     stow
     nerd-fonts.caskaydia-mono
@@ -27,7 +28,10 @@
     lspmux
     stremio-linux-shell
     github-copilot-cli
+    sox
     codex
+    iloader
+    libqalculate
   ];
 
   systemd.user.services.lsp-mux = {
